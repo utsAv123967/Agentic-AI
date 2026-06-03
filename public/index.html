@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SAP Invoice Viewer</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="shell">
+      <h1>Supplier Invoice Viewer</h1>
+      <form id="form" class="form">
+        <input id="invoice" type="text" placeholder="Invoice Number" value="5105622615" />
+        <input id="fiscalYear" type="text" placeholder="Fiscal Year" value="2019" />
+        <button type="submit" id="btn">Fetch</button>
+      </form>
+      <pre id="output">Enter details and click Fetch.</pre>
+    </div>
+    <script src="/app.js"></script>
+  </body>
+</html>
