@@ -1,0 +1,14 @@
+flask==3.0.0
+flask-cors==4.0.0
+langchain>=0.3.0
+langchain-core>=1.0.0
+langchain-ollama>=1.1.0
+pydantic>=2.9.0
+requests==2.32.3
+httpx>=0.27.0
+python-dotenv==1.0.1
+typing-extensions>=4.12.2
+
+# Gemini Cloud — uncomment to switch back
+# langchain-openai>=0.2.0
+# langchain-google-genai>=2.0.0
